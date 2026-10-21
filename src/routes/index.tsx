@@ -124,7 +124,7 @@ function SectionHead({ eyebrow, title, intro, light = false }: { eyebrow: string
   return (
     <div className="max-w-2xl">
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className={`mt-3 text-3xl font-extrabold sm:text-4xl ${light ? "text-navy-foreground" : "text-primary"}`}>{title}</h2>
+      <h2 className={`mt-3 text-4xl sm:text-5xl lg:text-6xl ${light ? "text-navy-foreground" : "text-primary"}`}>{title}</h2>
       {intro && <p className={`mt-4 text-lg ${light ? "text-navy-foreground/75" : "text-muted-foreground"}`}>{intro}</p>}
     </div>
   );
@@ -143,7 +143,7 @@ function Index() {
           <div className="hero-overlay absolute inset-0 -z-10" />
           <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:py-40">
             <p className="eyebrow">Construcción · Mantenimiento · Consultoría · Proveeduría</p>
-            <h1 className="mt-5 max-w-3xl text-4xl font-extrabold leading-[1.05] text-navy-foreground sm:text-5xl lg:text-6xl">
+            <h1 className="mt-5 max-w-3xl text-5xl leading-[0.95] text-navy-foreground sm:text-7xl lg:text-8xl">
               Construimos soluciones. <span className="text-accent">Impulsamos proyectos.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-navy-foreground/85">
@@ -189,7 +189,7 @@ function Index() {
                     <span className="grid h-12 w-12 place-items-center rounded-md bg-primary/5 text-primary"><s.icon className="h-6 w-6" aria-hidden /></span>
                     <span className="font-display text-sm font-bold text-muted-foreground/60">0{i + 1}</span>
                   </div>
-                  <h3 className="mt-5 text-xl font-bold text-primary">{s.title}</h3>
+                  <h3 className="mt-5 text-2xl font-bold text-primary">{s.title}</h3>
                   <p className="mt-3 text-muted-foreground">{s.text}</p>
                 </article>
               ))}
@@ -201,7 +201,7 @@ function Index() {
         <section className="py-20 sm:py-28" aria-labelledby="mv-title">
           <div className="mx-auto max-w-7xl px-4 sm:px-6">
             <p className="eyebrow">Identidad</p>
-            <h2 id="mv-title" className="mt-3 text-3xl font-extrabold text-primary sm:text-4xl">Misión, visión y valores</h2>
+            <h2 id="mv-title" className="mt-3 text-4xl text-primary sm:text-5xl lg:text-6xl">Misión, visión y valores</h2>
             <div className="mt-10 grid gap-6 lg:grid-cols-2">
               <div className="rounded-lg bg-primary p-8 text-primary-foreground sm:p-10">
                 <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-accent">Misión</h3>
@@ -232,7 +232,7 @@ function Index() {
             <ol className="mt-12 grid gap-px overflow-hidden rounded-lg bg-navy-foreground/15 md:grid-cols-3">
               {OBJECTIVES.map((o, i) => (
                 <li key={o.title} className="bg-navy-deep p-8">
-                  <span className="font-display text-5xl font-extrabold text-accent">0{i + 1}</span>
+                  <span className="font-display text-7xl font-black text-accent">0{i + 1}</span>
                   <h3 className="mt-4 text-xl font-bold text-navy-foreground">{o.title}</h3>
                   <p className="mt-3 text-navy-foreground/75">{o.text}</p>
                 </li>
@@ -246,7 +246,7 @@ function Index() {
           <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_2fr]">
             <div>
               <p className="eyebrow">¿Por qué elegirnos?</p>
-              <h2 id="why-title" className="mt-3 text-3xl font-extrabold text-primary sm:text-4xl">Una relación de trabajo clara y completa</h2>
+              <h2 id="why-title" className="mt-3 text-4xl text-primary sm:text-5xl lg:text-6xl">Una relación de trabajo clara y completa</h2>
               <a href="#contacto" className={`${btnAccent} mt-8`}>Solicitar cotización</a>
             </div>
             <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
